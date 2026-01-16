@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Prekių krepšelis</h1>
+    <section>
+      <div id="base">
+        <table>
+          <tr class="head">
+            <th>Produktas</th>
+            <th>pavadinimas</th>
+            <th>vieneto kaina</th>
+            <th>kiekis</th>
+            <th>bendra kaina</th>
+          </tr>
+          <tr class="head">
+            <td><img src="SIMcard.jpg" alt="kortele" /></td>
+            <td>Sim kortelė</td>
+            <td class="kaina">2.00 Eur.</td>
+            <td>
+              <input class="kiekis" type="number" value="1" placeholder="1" />
+            </td>
+            <td class="lineTotal">0.00</td>
+          </tr>
+          <tr class="head">
+            <td><img src="AppleiPhone11.jpg" alt="telefonas" /></td>
+            <td>Telefonas</td>
+            <td class="kaina">1200.00 Eur.</td>
+            <td>
+              <input class="kiekis" type="number" value="1" placeholder="1" />
+            </td>
+            <td class="lineTotal">0.00</td>
+          </tr>
+          <tr class="head">
+            <td><img src="SDCard.jpg" alt="SDkortele" /></td>
+            <td>SD kortelė</td>
+            <td class="kaina">35.00 Eur.</td>
+            <td>
+              <input class="kiekis" type="number" value="1" placeholder="1" />
+            </td>
+            <td class="lineTotal">0.00</td>
+          </tr>
+        </table>
+      </div>
+      <div id="end">
+        <button id="atsakymas">Atnaujinti</button>
+        <div id="cost">Užsakymo suma:</div>
+      </div>
+    </section>
+  </body>
+</html>

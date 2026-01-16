@@ -1,0 +1,15 @@
+<div>
+Nuotrauka
+Title
+Kaina
+Inputas 
+</div>
+
+Ilona Tkachova 8:38 PM
+{
+    id: 1,
+    name: "Sim kortelė",
+    price: 2,
+    quantity: 1,
+    image: "./assets/microSD_card.jpg",
+  },
